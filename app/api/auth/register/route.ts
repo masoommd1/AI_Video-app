@@ -1,6 +1,5 @@
 import { connectToDatabase } from "@/lib/db";
 import User from "@/model/user";
-import { error } from "console";
 import { NextRequest, NextResponse } from "next/server";
 
 export async function POST(request: NextRequest) {
